@@ -1,0 +1,14 @@
+.vs/
+bin/
+obj/
+
+ticketingapp.client/node_modules/
+ticketingapp.client/dist/
+
+.env
+.env.*
+*.log
+.vscode/
+.idea/
+*.user
+*.suo

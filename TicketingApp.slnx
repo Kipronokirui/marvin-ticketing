@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="ticketingapp.client/ticketingapp.client.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="TicketingApp.Server/TicketingApp.Server.csproj" />
+</Solution>
